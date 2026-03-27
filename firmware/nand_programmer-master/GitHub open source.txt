@@ -1,0 +1,5 @@
+基于开源项目 NANDO (NANDopen) programmer 开发，项目原始代码及设计文件托管于 GitHub：https://github.com/bbogush/nand_programmer
+
+基于开源项目 NANDO (NANDopen) programmer 开发，项目原始代码及设计文件托管于 GitHub：https://github.com/biaoge88v/nand_programmer
+
+基于开源项目 NANDO (NANDopen) programmer 开发，项目原始代码及设计文件托管于 GitHub：https://github.com/7134956/nand_programmer

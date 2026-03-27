@@ -1,0 +1,26 @@
+# Dumps NAND (multi-GB)
+*.bin
+*.dd
+*.img
+*.raw
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/

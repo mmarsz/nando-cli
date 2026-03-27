@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package>
+    <DisplayName>NANDO</DisplayName>
+    <Description>NANDO software.</Description>
+    <Version>3.4.0-1</Version>
+    <ReleaseDate>2020-12-20</ReleaseDate>
+    <Licenses>
+        <License name="GNU General Public License" file="license.txt" />
+    </Licenses>
+    <Default>true</Default>
+    <Script>installscript.qs</Script>
+</Package>
